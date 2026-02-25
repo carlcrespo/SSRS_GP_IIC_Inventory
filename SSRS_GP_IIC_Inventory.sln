@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F14B399A-7131-4C87-9E4B-1186C45EF12D}") = "SSRS_GP_IIC_Inventory", "SSRS_GP_IIC_Inventory.rptproj", "{6549A313-BE93-00F8-41E5-3CBC3953856D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Default = Debug|Default
+		DebugLocal|Default = DebugLocal|Default
+		Release|Default = Release|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6549A313-BE93-00F8-41E5-3CBC3953856D}.Debug|Default.ActiveCfg = Debug
+		{6549A313-BE93-00F8-41E5-3CBC3953856D}.Debug|Default.Build.0 = Debug
+		{6549A313-BE93-00F8-41E5-3CBC3953856D}.Debug|Default.Deploy.0 = Debug
+		{6549A313-BE93-00F8-41E5-3CBC3953856D}.DebugLocal|Default.ActiveCfg = DebugLocal
+		{6549A313-BE93-00F8-41E5-3CBC3953856D}.DebugLocal|Default.Build.0 = DebugLocal
+		{6549A313-BE93-00F8-41E5-3CBC3953856D}.Release|Default.ActiveCfg = Release
+		{6549A313-BE93-00F8-41E5-3CBC3953856D}.Release|Default.Build.0 = Release
+		{6549A313-BE93-00F8-41E5-3CBC3953856D}.Release|Default.Deploy.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8C67A4D2-AD95-4E5A-8784-53DBFA30997C}
+	EndGlobalSection
+EndGlobal
